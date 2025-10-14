@@ -1,4 +1,4 @@
-const apiUrl = "https://emoji-production.up.railway.app/api/emojis";
+const apiUrl = " https://emoji-hub-eight.vercel.app/api/emojis";
 
 const emojiList = document.getElementById("emojiList");
 const searchInput = document.getElementById("searchInput");
